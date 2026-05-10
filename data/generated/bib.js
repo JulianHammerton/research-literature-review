@@ -1,0 +1,130 @@
+﻿define({ entries : {
+    "GIMENEZ2022107099": {
+        "author": "Gimenez, Javier and Sansoni, Sebastian and Tosetti, Santiago and Capraro, Flavio and Carelli, Ricardo",
+        "doi": "10.1016/j.compag.2022.107099",
+        "journal": "Computers and Electronics in Agriculture",
+        "keywords": "Challenge:Difficult Forest Data Acquisition, Sensor:RGB-D, Method:SLAM",
+        "pages": "107099",
+        "title": "Trunk detection in tree crops using RGB-D images for structure-based ICM-SLAM",
+        "type": "article",
+        "url": "https://doi.org/10.1016/j.compag.2022.107099",
+        "volume": "199",
+        "year": "2022"
+    },
+    "PROUDMAN2022104240": {
+        "author": "Proudman, Alexander and Ramezani, Milad and Digumarti, Sundara Tejaswi and Chebrolu, Nived and Fallon, Maurice",
+        "doi": "10.1016/j.robot.2022.104240",
+        "journal": "Robotics and Autonomous Systems",
+        "keywords": "Challenge:Difficult Forest Data Acquisition, Sensor:LiDAR, Task:Forest Inventory",
+        "pages": "104240",
+        "title": "Towards real-time forest inventory using handheld LiDAR",
+        "type": "article",
+        "url": "https://doi.org/10.1016/j.robot.2022.104240",
+        "volume": "157",
+        "year": "2022"
+    },
+    "bornand2024completing": {
+        "author": "Bornand, Aline and Abegg, Meinrad and Morsdorf, Felix and Rehush, Natalia",
+        "doi": "10.1111/2041-210X.14412",
+        "journal": "Methods in Ecology and Evolution",
+        "keywords": "Challenge:Building Useful Tree Models from Scans, Method:Deep Learning",
+        "number": "11",
+        "pages": "2010--2023",
+        "title": "Completing 3D point clouds of individual trees using deep learning",
+        "type": "article",
+        "url": "https://doi.org/10.1111/2041-210X.14412",
+        "volume": "15",
+        "year": "2024"
+    },
+    "camurri2026arxiv": {
+        "author": "Camurri, M. and Tomelleri, E. and Mattamala, M. and Laina, S. B. and Jacquet, M. and Behley, J. and Kushwaha, S. K. P. and Nan, F. and Chebrolu, N. and Frei{\\ss}muth, L. and Harms, M. C. and Malladi, M. V. R. and Yang, F. and Frey, J. and Cadena, C. and Hutter, M. and Schweier, J. and Alexis, K. and Stachniss, C. and Fallon, M. and Leutenegger, S.",
+        "doi": "10.48550/arXiv.2604.14652",
+        "journal": "arXiv preprint arXiv:2604.14652",
+        "keywords": "General:Sustainable Forestry, Method:Robotics",
+        "title": "DigiForest: Digital Analytics and Robotics for Sustainable Forestry",
+        "type": "article",
+        "url": "https://arxiv.org/abs/2604.14652",
+        "year": "2026"
+    },
+    "chen2024survey": {
+        "author": "Chen, Guikun and Wang, Wenguan",
+        "doi": "10.48550/arXiv.2401.03890.",
+        "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "keywords": "Challenge:Representing Trees with Gaussian Splatting, Method:Survey",
+        "note": "arXiv:2401.03890v4",
+        "title": "A Survey on 3D Gaussian Splatting",
+        "type": "article",
+        "url": "https://arxiv.org/abs/2401.03890v4",
+        "year": "2024"
+    },
+    "hu2022forest": {
+        "author": "Hu, Chunhe and Yang, Chenxiang and Li, Kai and Zhang, Junguo",
+        "doi": "10.3390/app12094442",
+        "journal": "Applied Sciences",
+        "keywords": "Challenge:Difficult Forest Data Acquisition, Sensor:LiDAR, Sensor:Camera",
+        "number": "9",
+        "pages": "4442",
+        "title": "A Forest Point Cloud Real-Time Reconstruction Method with Single-Line Lidar Based on Visual--IMU Fusion",
+        "type": "article",
+        "url": "https://doi.org/10.3390/app12094442",
+        "volume": "12",
+        "year": "2022"
+    },
+    "krispin2024realtime": {
+        "author": "Krispin-Avraham, Itay and Orfaig, Roy and Bobrovsky, Ben-Zion",
+        "doi": "10.48550/arXiv.2412.05594",
+        "journal": "arXiv preprint arXiv:2412.05594",
+        "keywords": "Challenge:Low-Power Edge Perception, Hardware:Hailo-8, Sensor:LiDAR",
+        "title": "Real-Time 3D Object Detection Using InnovizOne LiDAR and Low-Power Hailo-8 AI Accelerator",
+        "type": "article",
+        "url": "https://arxiv.org/abs/2412.05594",
+        "year": "2024"
+    },
+    "li2025landscape": {
+        "author": "Li, J. and others",
+        "doi": "10.3390/rs17081473",
+        "journal": "Remote Sensing",
+        "keywords": "Challenge:Representing Trees with Gaussian Splatting, Method:3D Reconstruction",
+        "number": "8",
+        "pages": "1473",
+        "title": "A Method for the 3D Reconstruction of Landscape Trees in the Leafless Stage",
+        "type": "article",
+        "url": "https://doi.org/10.3390/rs17081473",
+        "volume": "17",
+        "year": "2025"
+    },
+    "malladi2024tree": {
+        "author": "Malladi, Meher V. R. and Guadagnino, Tiziano and Lobefaro, Luca and Mattamala, Matias and Griess, Holger and Schweier, Janine and Chebrolu, Nived and Fallon, Maurice and Behley, Jens and Stachniss, Cyrill",
+        "booktitle": "2024 IEEE International Conference on Robotics and Automation",
+        "doi": "10.1109/ICRA57147.2024.10611169",
+        "keywords": "Challenge:Building Useful Tree Models from Scans, Task:Instance Segmentation, Sensor:LiDAR",
+        "pages": "17933--17940",
+        "title": "Tree Instance Segmentation and Traits Estimation for Forestry Environments Exploiting LiDAR Data Collected by Mobile Robots",
+        "type": "inproceedings",
+        "url": "https://doi.org/10.1109/ICRA57147.2024.10611169",
+        "year": "2024"
+    },
+    "silva2022edge": {
+        "author": "da Silva, Daniel Queir{\\'o}s and dos Santos, Filipe Neves and Filipe, V{\\'i}tor and Sousa, Armando Jorge and Oliveira, Paulo Moura",
+        "doi": "10.3390/robotics11060136",
+        "journal": "Robotics",
+        "keywords": "Challenge:Low-Power Edge Perception, Hardware:Coral TPU, Hardware:Edge AI",
+        "number": "6",
+        "pages": "136",
+        "title": "Edge AI-Based Tree Trunk Detection for Forestry Monitoring Robotics",
+        "type": "article",
+        "url": "https://doi.org/10.3390/robotics11060136",
+        "volume": "11",
+        "year": "2022"
+    },
+    "treex_unsupervised": {
+        "author": "Burmeister, Josafat-Mattias and Tockner, Andreas and Reder, Stefan and Engel, Markus and Richter, Rico and Mund, Jan-Peter and D{\\\"o}llner, J{\\\"u}rgen",
+        "doi": "10.48550/arXiv.2509.03633",
+        "journal": "arXiv preprint arXiv:2509.03633",
+        "keywords": "Challenge:Building Useful Tree Models from Scans, Method:Unsupervised Learning, Task:Instance Segmentation",
+        "title": "treeX: Unsupervised Tree Instance Segmentation in Dense Forest Point Clouds",
+        "type": "article",
+        "url": "https://arxiv.org/abs/2509.03633",
+        "year": "2025"
+    }
+}});
